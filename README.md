@@ -1,7 +1,7 @@
 # Hi 👋, I'm Shiuly Akhter
 
 <div align="center">
-  <img src="https://i.postimg.cc/43Xty2wX/Gemini-Generated-Image-likqyllikqyllikq.jpg" alt="Banner" />
+  <img src="https://i.postimg.cc/9MhWCsph/Gemini-Generated-Image-wfi6g8wfi6g8wfi6.jpg" alt="Banner" />
 </div>
 
 <h3 align="center">🚀 Front-End Developer | MERN Stack Specialist | React Enthusiast</h3>
