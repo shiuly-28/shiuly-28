@@ -1,7 +1,7 @@
 # Hi 👋, I'm Shiuly Akhter
 
 <div align="center">
-  <img src="https://i.postimg.cc/Wz4ZM6GG/Teal-and-Black-Modern-Programmer-New-Linked-In-Banner-(1).png" alt="Banner" />
+  <img src="https://i.postimg.cc/43Xty2wX/Gemini-Generated-Image-likqyllikqyllikq.jpg" alt="Banner" />
 </div>
 
 <h3 align="center">🚀 Front-End Developer | MERN Stack Specialist | React Enthusiast</h3>
